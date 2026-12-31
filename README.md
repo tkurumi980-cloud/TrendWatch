@@ -35,13 +35,13 @@ Fork it → add one free key → pick your keywords → GitHub Actions watches t
 
 <!--TRENDWATCH:START-->
 
-### 📊 Live trends - updated 2026-12-30 02:21 UTC
+### 📊 Live trends - updated 2026-12-31 02:04 UTC
 
 <img src="reports/latest.svg" alt="Latest TrendWatch trends" width="600">
 
 **🚀 Breakouts on the watchlist**
 
-- ↗️ **memorial shirt** is breaking out on google search: +20% over 7D  (1M -14%, 3M -78%)
+- 🔥 **personalized pet portrait** is breaking out on google search: +100% over 7D  (1M -50%, 3M -90%)
 
 <sub>Auto-updated by TrendWatch · powered by [Trends MCP](https://www.trendsmcp.ai)</sub>
 
